@@ -34,14 +34,14 @@ function MyApp({ Component, pageProps }) {
       <Head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>DentalClinic – Free Next.js Template for Dentists & Clinics</title>
+        <title>Medicare Dental Clinic – Trusted Dental Care in Karachi</title>
         <meta
           name="description"
-          content="Free Next.js Template for Dentists, Clinics & Doctors – Built with Bootstrap"
+          content="Medicare Dental Clinic offers expert dental care including implants, orthodontics, root canal treatment, teeth whitening, and more in Karachi, Pakistan."
         />
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="DentalClinic – Free Next.js Template for Dentists & Clinics" />
-        <meta property="og:description" content="Free Next.js Template for Dentists, Clinics & Doctors – Built with Bootstrap" />
+        <meta property="og:title" content="Medicare Dental Clinic – Trusted Dental Care in Karachi" />
+        <meta property="og:description" content="Medicare Dental Clinic offers expert dental care including implants, orthodontics, root canal treatment, teeth whitening, and more in Karachi, Pakistan." />
       </Head>
       <Layout>
         <ThemeProvider>

@@ -1,13 +1,15 @@
 {
     "compilerOptions": {
       "baseUrl": "src",
+       "ignoreDeprecations": "6.0",
       "paths": {
         "components/*": ["components/*"],
         "hooks/*": ["hooks/*"],
         "theme/*": ["theme/*"],
         "styles/*": ["styles/*"],
         "plugins/*": ["plugins/*"],
-        "assets/*": ["assets/*"]
+        "assets/*": ["assets/*"],
+        "data": ["data.js"]
       }
     },
     "include": ["src"]

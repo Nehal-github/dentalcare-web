@@ -9,6 +9,7 @@ const Hero = () => {
     <section className="wrapper bg-dark">
       <div className="swiper-hero dots-over">
         <div className="swiper-slide bg-dark bg-image hero" aria-label="Hero section background">
+          <div className="hero-overlay" />
           <div className="container h-100">
             <div className="row h-100 hero-text">
               <div
@@ -31,12 +32,12 @@ const Hero = () => {
                   className="lato lead fs-18 lh-sm mb-7 text-white animate__animated animate__slideInRight animate__delay-3s"
                   aria-label="Supporting text"
                 >
-                  Discover the difference exceptional dentistry makes with Dental Clinic — an SEO-optimized dental website template.
+                  Discover the difference exceptional dentistry makes at Medicare Dental Clinic — where your comfort and oral health come first.
                 </p>
                 <div className="animate__animated animate__slideInUp animate__delay-3s merriweather">
                   <NextLink
                     title="Book Appointment"
-                    href="#"
+                    href="/appointment"
                     className="btn btn-lg rounded"
                     aria-label="Book an appointment"
                   />

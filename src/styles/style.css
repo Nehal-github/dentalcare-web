@@ -79,24 +79,39 @@ section h2 {
 
 /* Hero Section */
 .hero {
-  background: url('/img/hero-bg.webp') center right / cover no-repeat;
+  position: relative;
+  background: url('/img/hero-bg.webp') center center / cover no-repeat;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0, 51, 102, 0.90) 0%, rgba(0, 51, 102, 0.55) 55%, rgba(179, 229, 252, 0.20) 100%);
+  z-index: 0;
+}
+
+.hero .container {
+  position: relative;
+  z-index: 1;
 }
 
 .hero h1,
 .hero h3,
-.hero p,
-.hero .btn {
-  color: #003366 !important;
+.hero p {
+  color: #fff !important;
 }
 
 .hero .btn {
-  border: 2px solid #003366 !important;
+  color: #fff !important;
+  border: 2px solid rgba(255, 255, 255, 0.85) !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+  backdrop-filter: blur(4px);
 }
 
 .hero .btn:hover {
-  background-color: #003366;
-  color: #fff !important;
-  border: 2px solid #003366 !important;
+  background: #fff !important;
+  color: #003366 !important;
+  border: 2px solid #fff !important;
 }
 
 /* Counter Cards */
@@ -193,4 +208,114 @@ section h2 {
 
 .navbar-expand-lg.transparent:not(.fixed) {
   padding-top: 0 !important;
+}
+
+/* ── Service Showcase Cards (Home page) ── */
+.service-showcase-card {
+  position: relative;
+  display: block;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-showcase-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0, 51, 102, 0.18) !important;
+}
+
+.service-showcase-card img {
+  transition: transform 0.45s ease;
+}
+
+.service-showcase-card:hover img {
+  transform: scale(1.06);
+}
+
+.service-showcase-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 51, 102, 0.88) 0%, rgba(0, 51, 102, 0.35) 55%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1rem 1rem 1.1rem;
+  transition: background 0.3s ease;
+}
+
+.service-showcase-card:hover .service-showcase-overlay {
+  background: linear-gradient(to top, rgba(0, 51, 102, 0.95) 0%, rgba(0, 51, 102, 0.55) 65%, rgba(0, 51, 102, 0.05) 100%);
+}
+
+/* ── Service gallery thumbnails ── */
+.service-thumb,
+.service-gallery-card {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  cursor: pointer;
+}
+
+.service-thumb:hover,
+.service-gallery-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 51, 102, 0.15) !important;
+}
+
+/* ── Gallery page filter buttons ── */
+.gallery-filter-btn {
+  font-family: 'Merriweather', serif;
+  font-size: 0.82rem;
+  padding: 0.45rem 1.1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+  border: 2px solid #003366;
+}
+
+.active-filter-btn {
+  background: #003366;
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(0, 51, 102, 0.25);
+}
+
+.inactive-filter-btn {
+  background: transparent;
+  color: #003366;
+}
+
+.inactive-filter-btn:hover {
+  background: #003366;
+  color: #fff;
+}
+
+/* ── Gallery image cards ── */
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 28px rgba(0, 51, 102, 0.2) !important;
+}
+
+.gallery-item img {
+  transition: transform 0.45s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.07);
+}
+
+.gallery-item-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0, 51, 102, 0.85) 0%, transparent 100%);
+  padding: 2rem 0.75rem 0.75rem;
+  transform: translateY(100%);
+  transition: transform 0.35s ease;
+}
+
+.gallery-item:hover .gallery-item-caption {
+  transform: translateY(0);
 }

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\kk\\\\Desktop\\\\medicare\\\\next-js\\\\public\\\\img\\\\\" -Recurse -File | ForEach-Object { $_.FullName })"
+    ]
+  }
+}

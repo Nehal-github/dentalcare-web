@@ -2,12 +2,12 @@ const socialLinks = [
   {
     id: 1,
     icon: 'uil uil-facebook-f',
-    url: 'https://www.facebook.com/',
+    url: '#',
   },
   {
     id: 2,
     icon: 'uil uil-instagram',
-    url: 'https://www.instagram.com/',
+    url: '#',
   },
 ];
 

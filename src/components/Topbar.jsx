@@ -1,24 +1,24 @@
 const Topbar = () => {
   const contactItems = [
     {
-      href: 'tel:+911234567890',
+      href: 'tel:+923112663707',
       icon: 'uil-phone-volume',
-      text: '+91 12345 67890',
+      text: '+92 311 2663707',
     },
     {
-      href: 'mailto:company@gmail.com',
+      href: 'mailto:info@medicareclinic.com',
       icon: 'uil-envelope',
-      text: 'company@gmail.com',
+      text: 'info@medicareclinic.com',
     },
   ];
 
   const socialLinks = [
     {
-      href: 'https://www.facebook.com/',
+      href: '#',
       icon: 'uil-facebook',
     },
     {
-      href: 'https://www.instagram.com/',
+      href: '#',
       icon: 'uil-instagram',
     },
   ];

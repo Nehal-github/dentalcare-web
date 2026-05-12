@@ -14,9 +14,9 @@ const renderWidget = (list, title) => (
   <div className="widget">
     <h3 className="widget-title fs-24 mb-3 merriweather">{title}</h3>
     <ul className="list-unstyled text-reset mb-0">
-      {list.map(({ title, id }) => (
+      {list.map(({ title, id, href = '#' }) => (
         <li key={id}>
-          <NextLink href="#" title={title} className="lato" />
+          <NextLink href={href} title={title} className="lato" />
         </li>
       ))}
     </ul>
@@ -48,7 +48,7 @@ const Footer = () => {
                 />
               </div>
               <p className="lead mb-5 fs-18 text-white lato text-justify">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis quas ratione odit, iste minima, debitis aliquam asperiores ab accusantium error.
+                Medicare Dental Clinic is committed to providing high-quality, compassionate dental care for the whole family. Your healthy smile is our priority.
               </p>
               <h3 className="fs-24 text-white merriweather">Follow Us On</h3>
               <SocialLinks className="nav social text-md-end" />
@@ -70,19 +70,19 @@ const Footer = () => {
               <div className="d-flex mb-3">
                 <i className="uil uil-location-pin-alt fs-30 text-white" />
                 <address className="ms-2 text-white lato">
-                  123 Main Street, Springfield, IL 62704, United States
+                  Karachi, Pakistan
                 </address>
               </div>
               <div className="d-flex mb-3 align-items-center">
                 <i className="uil uil-envelope fs-26 text-white" />
-                <a href="mailto:company@gmail.com" className="ms-2 text-white lato">
-                  company@gmail.com
+                <a href="mailto:info@medicareclinic.com" className="ms-2 text-white lato">
+                  info@medicareclinic.com
                 </a>
               </div>
               <div className="d-flex align-items-center">
                 <i className="uil uil-phone-volume fs-26 text-white" />
-                <a href="tel:+911234567890" className="ms-2 text-white lato fs-18">
-                  +91 12345 67890
+                <a href="tel:+923112663707" className="ms-2 text-white lato fs-18">
+                  +92 311 2663707
                 </a>
               </div>
             </div>
@@ -93,7 +93,7 @@ const Footer = () => {
 
         <div className="d-md-flex align-items-center justify-content-center">
           <p className="mb-2 mb-lg-0 text-white lato text-center">
-            © {currentYear} Dental Clinic - SEO Optimized Dental Website Template. All rights reserved.
+            © {currentYear} Medicare Dental Clinic. All rights reserved.
           </p>
         </div>
       </div>

@@ -71,7 +71,7 @@ const Navbar = ({
               <NextLink href="/" title="Home" className="nav-link" />
             </li>
             <li className="nav-item" data-bs-dismiss="offcanvas">
-              <NextLink href="#" title="About Us" className="nav-link" />
+              <NextLink href="/about" title="About Us" className="nav-link" />
             </li>
             <li className="nav-item dropdown">
               <DropdownToggleLink
@@ -80,10 +80,10 @@ const Navbar = ({
                 className="nav-link dropdown-toggle"
               />
               <ul className="dropdown-menu" data-bs-dismiss="offcanvas">
-                {services.map(({ id, title }) => (
+                {services.map(({ id, title, href }) => (
                   <ListItemLink
                     key={id}
-                    href="#"
+                    href={href || '#'}
                     title={title}
                     linkClassName="dropdown-item"
                   />
@@ -91,10 +91,10 @@ const Navbar = ({
               </ul>
             </li>
             <li className="nav-item" data-bs-dismiss="offcanvas">
-              <NextLink href="#" title="Gallery" className="nav-link" />
+              <NextLink href="/gallery" title="Gallery" className="nav-link" />
             </li>
             <li className="nav-item" data-bs-dismiss="offcanvas">
-              <NextLink href="#" title="Contact Us" className="nav-link" />
+              <NextLink href="/contact" title="Contact Us" className="nav-link" />
             </li>
             <li
               className="nav-item align-items-center d-flex mt-2 mt-lg-0 ms-lg-4 merriweather"
@@ -102,7 +102,7 @@ const Navbar = ({
             >
               <NextLink
                 title="Book Appointment"
-                href="#"
+                href="/appointment"
                 className="btn btn-sm bg-color text-white mb-lg-1 rounded border-0"
               />
             </li>
@@ -112,12 +112,12 @@ const Navbar = ({
           <div className="offcanvas-footer d-lg-none">
             <div>
               <NextLink
-                title="company@gmail.com"
+                title="info@medicareclinic.com"
                 className="link-inverse"
-                href="mailto:company@gmail.com"
+                href="mailto:info@medicareclinic.com"
               />
               <br />
-              <NextLink href="tel:+911234567890" title="+9180008 50036" />
+              <NextLink href="tel:+923112663707" title="+92 311 2663707" />
               <br />
               <SocialLinks />
             </div>

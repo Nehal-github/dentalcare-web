@@ -1,54 +1,38 @@
 import Image from 'next/image';
 
-const images = [
-  {
-    src: '/img/best-dental-hospital.webp',
-    alt: 'Best Dental Hospital in Location | Dental Clinic - SEO Optimized Dental Website Template',
-    className: 'col-md-10 offset-md-2',
-  },
-  {
-    src: '/img/best-dental-hospital-2.webp',
-    alt: 'Best Dental Hospital in Location | Dental Clinic - SEO Optimized Dental Website Template',
-    className: 'col-md-12',
-  },
-  {
-    src: '/img/best-dental-hospital-3.webp',
-    alt: 'Best Dental Hospital in Location | Dental Clinic - SEO Optimized Dental Website Template',
-    className: 'col-md-6',
-    single: true,
-  },
-];
-
 const Tiles = () => (
-  <div className="row gx-md-5 gy-5 align-items-center">
-    <div className="col-md-6">
-      <div className="row gx-md-5 gy-5">
-        {images
-          .filter(img => !img.single)
-          .map(({ src, alt, className }, index) => (
-            <div className={className} key={index}>
-              <figure className="rounded">
-                <Image
-                  src={src}
-                  alt={alt}
-                  width={800}
-                  height={600}
-                  layout="responsive"
-                />
-              </figure>
-            </div>
-          ))}
-      </div>
+  <div className="row gx-md-4 gy-4 align-items-stretch">
+    {/* Left column: stacked pair */}
+    <div className="col-md-6 d-flex flex-column gap-4">
+      <figure className="rounded overflow-hidden m-0 shadow-sm" style={{ flex: 1 }}>
+        <Image
+          src="/img/dent5.webp"
+          alt="Medicare Dental Clinic – Clinic Interior"
+          width={600}
+          height={380}
+          style={{ width: '100%', height: '100%', objectFit: 'cover', minHeight: '180px', display: 'block' }}
+        />
+      </figure>
+      <figure className="rounded overflow-hidden m-0 shadow-sm" style={{ flex: 1 }}>
+        <Image
+          src="/img/dent6.webp"
+          alt="Medicare Dental Clinic – Modern Equipment"
+          width={600}
+          height={380}
+          style={{ width: '100%', height: '100%', objectFit: 'cover', minHeight: '180px', display: 'block' }}
+        />
+      </figure>
     </div>
 
+    {/* Right column: single tall image */}
     <div className="col-md-6">
-      <figure className="rounded">
+      <figure className="rounded overflow-hidden m-0 shadow-sm h-100">
         <Image
-          src={images.find(img => img.single).src}
-          alt={images.find(img => img.single).alt}
-          width={800}
-          height={600}
-          layout="responsive"
+          src="/img/dent7.webp"
+          alt="Medicare Dental Clinic – Patient Care"
+          width={600}
+          height={780}
+          style={{ width: '100%', height: '100%', objectFit: 'cover', minHeight: '360px', display: 'block' }}
         />
       </figure>
     </div>

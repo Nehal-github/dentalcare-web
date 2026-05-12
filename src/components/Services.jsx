@@ -51,7 +51,7 @@ const Services = () => {
             style={{ width: `${h2Width}px` }}
           >
             <h3 className="fs-18 fw-bold text-second merriweather mb-0 me-3">
-              Dental Clinic
+              Medicare Dental Clinic
             </h3>
             <div
               style={{
@@ -63,11 +63,11 @@ const Services = () => {
           </div>
 
           <h2 className="fs-38 mb-5 merriweather d-inline" ref={h2Ref}>
-            Best Dental Hospital in Location
+            Trusted Dental Care in Karachi
           </h2>
 
           <p className="mb-5 fs-18 text-justify lato">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis quas ratione odit, iste minima, debitis aliquam asperiores ab accusantium error, possimus magni dolore incidunt illo esse? Id recusandae qui velit rerum a eum fugit! Iste, quia. Beatae esse distinctio modi aperiam! Culpa recusandae aut, nam perspiciatis officia veniam modi esse? Reprehenderit exercitationem ipsa iste quam, molestiae ipsum pariatur! Quia ex facere delectus, libero consequatur laboriosam placeat unde alias. Tempore omnis, porro amet quam placeat architecto atque numquam. Nobis doloribus est, consectetur libero quae facere ex exercitationem cum praesentium, temporibus voluptatum beatae magni nostrum quo magnam, voluptate reprehenderit facilis a accusantium!
+            At Medicare Dental Clinic, we combine years of clinical expertise with modern dental technology to deliver outstanding results for every patient. Whether you need a routine check-up, cosmetic enhancement, or a complex dental procedure, our team of qualified dentists is dedicated to making your experience comfortable, safe, and effective. We treat every patient with personalised attention and genuine care — because a healthy smile can truly change your life.
           </p>
 
           <ListColumn list={aboutList1} />
